@@ -1,0 +1,6 @@
+@AluguelEquipamentosApi_HostAddress = http://localhost:5068
+
+GET {{AluguelEquipamentosApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
